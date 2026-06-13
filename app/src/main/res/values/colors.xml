@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mirrors the Compose palette in feature/listing/ui/theme/Color.kt, so the XML Details screen
+     and the Compose Listing screen share one set of colors. -->
+<resources>
+    <color name="blue_20">#003258</color>
+    <color name="blue_40">#0061A4</color>
+    <color name="blue_80">#9ECAFF</color>
+    <color name="blue_container_40">#D1E4FF</color>
+    <color name="blue_container_80">#00497D</color>
+
+    <color name="neutral_10">#001F33</color>
+    <color name="neutral_90">#D6E4F0</color>
+    <color name="neutral_99">#FAFCFF</color>
+    <color name="neutral_variant_30">#3E4D5B</color>
+    <color name="neutral_variant_80">#BBC8D4</color>
+    <color name="neutral_variant_90">#D7E3F0</color>
+</resources>

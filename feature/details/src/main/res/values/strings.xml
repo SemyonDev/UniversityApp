@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_label_name">Name</string>
+    <string name="details_label_country">Country</string>
+    <string name="details_label_country_code">Country Code</string>
+    <string name="details_label_state_province">State / Province</string>
+    <string name="details_label_domains">Domains</string>
+    <string name="details_label_web_pages">Web Pages</string>
+    <!-- The button reloads the listing and returns; this screen keeps its opened snapshot. -->
+    <string name="details_button_refresh"> Back &amp; Refresh</string>
+</resources>

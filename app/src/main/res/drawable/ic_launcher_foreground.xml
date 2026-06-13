@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- University mark: a columned hall with a stack of books in front. White silhouette on the
+     blue background; blue lines carve the book separations and pages. Kept inside the center
+     ~66dp safe zone so adaptive masks never clip it. Reused as the monochrome layer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Building (behind) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,21 L76,34 L32,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,34 L74,34 L74,37 L34,37 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,37 L40,37 L40,48 L36,48 Z M47,37 L51,37 L51,48 L47,48 Z M57,37 L61,37 L61,48 L57,48 Z M68,37 L72,37 L72,48 L68,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,48 L76,48 L76,51 L32,51 Z" />
+
+    <!-- Book stack (in front), bottom to top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,70 L73,70 A2,2 0 0 1 75,72 L75,77 A2,2 0 0 1 73,79 L35,79 A2,2 0 0 1 33,77 L33,72 A2,2 0 0 1 35,70 Z" />
+    <!-- Bookmark hanging from the front book -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,74 L64,74 L64,84 L61,81 L58,84 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,60 L71,60 A2,2 0 0 1 73,62 L73,66 A2,2 0 0 1 71,68 L37,68 A2,2 0 0 1 35,66 L35,62 A2,2 0 0 1 37,60 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,50 L68,50 A2,2 0 0 1 70,52 L70,56 A2,2 0 0 1 68,58 L40,58 A2,2 0 0 1 38,56 L38,52 A2,2 0 0 1 40,50 Z" />
+
+    <!-- Page / cover lines -->
+    <path
+        android:strokeColor="#0061A4"
+        android:strokeWidth="1.3"
+        android:strokeLineCap="round"
+        android:pathData="M36,73 L73,73 M39,71 L39,78 M43,71 L43,78" />
+    <path
+        android:strokeColor="#0061A4"
+        android:strokeWidth="1.3"
+        android:strokeLineCap="round"
+        android:pathData="M38,63 L71,63 M41,61 L41,67 M45,61 L45,67" />
+    <path
+        android:strokeColor="#0061A4"
+        android:strokeWidth="1.3"
+        android:strokeLineCap="round"
+        android:pathData="M41,53 L67,53 M44,51 L44,57 M48,51 L48,57" />
+</vector>

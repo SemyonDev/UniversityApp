@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light scheme, kept in sync with the Compose lightColorScheme in Theme.kt so both screens
+         share one background/surface/primary. Dark scheme lives in values-night/themes.xml. -->
+    <style name="Theme.UniversityApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_40</item>
+        <item name="colorOnPrimary">@color/neutral_99</item>
+        <item name="colorPrimaryContainer">@color/blue_container_40</item>
+        <item name="colorOnPrimaryContainer">@color/neutral_10</item>
+        <item name="android:colorBackground">@color/neutral_99</item>
+        <item name="colorOnBackground">@color/neutral_10</item>
+        <item name="colorSurface">@color/neutral_99</item>
+        <item name="colorOnSurface">@color/neutral_10</item>
+        <item name="colorSurfaceVariant">@color/neutral_variant_90</item>
+        <item name="colorOnSurfaceVariant">@color/neutral_variant_30</item>
+        <item name="colorOutline">@color/neutral_variant_30</item>
+    </style>
+</resources>

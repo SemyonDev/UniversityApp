@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listing_title">Universities - UAE</string>
+    <string name="listing_empty">No universities found.</string>
+    <string name="listing_error_title">Something went wrong</string>
+    <string name="listing_action_retry">Retry</string>
+    <string name="listing_offline_cached">You\'re offline - showing saved data.</string>
+
+    <!-- Typed error messages -->
+    <string name="error_network">No internet connection. Please check your network and try again.</string>
+    <string name="error_server">The server couldn\'t handle the request. Please try again later.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+</resources>
